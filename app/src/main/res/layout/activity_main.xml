@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:fillViewport="true"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:paddingStart="28dp"
+        android:paddingTop="32dp"
+        android:paddingEnd="28dp"
+        android:paddingBottom="24dp">
+
+        <Button
+            android:id="@+id/btnProfilOrganisasi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:backgroundTint="#6200EE"
+            android:text="PROFIL ORGANISASI"
+            android:textColor="#FFFFFF"
+            app:cornerRadius="4dp" />
+
+        <Button
+            android:id="@+id/btnRegisterOnline"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:backgroundTint="#6200EE"
+            android:text="REGISTER ONLINE"
+            android:textColor="#FFFFFF"
+            app:cornerRadius="4dp" />
+
+        <Button
+            android:id="@+id/btnNilaiWawancara"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="#6200EE"
+            android:text="NILAI WAWANCARA"
+            android:textColor="#FFFFFF"
+            app:cornerRadius="4dp" />
+
+        <ImageView
+            android:id="@+id/imgLogo"
+            android:layout_width="95dp"
+            android:layout_height="95dp"
+            android:layout_marginBottom="18dp"
+            android:contentDescription="Logo Organisasi"
+            android:scaleType="fitCenter"
+            android:src="@drawable/logouhtp_andro" />
+
+        <ImageView
+            android:id="@+id/imgGedung"
+            android:layout_width="match_parent"
+            android:layout_height="155dp"
+            android:layout_marginBottom="20dp"
+            android:contentDescription="Foto Gedung Kampus"
+            android:scaleType="centerCrop"
+            android:src="@drawable/gedung" />
+
+        <Button
+            android:id="@+id/btnTentangAplikasi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:backgroundTint="#6200EE"
+            android:text="TENTANG APLIKASI"
+            android:textColor="#FFFFFF"
+            app:cornerRadius="4dp" />
+
+        <Button
+            android:id="@+id/btnKomentar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#6200EE"
+            android:text="KOMENTAR"
+            android:textColor="#FFFFFF"
+            app:cornerRadius="4dp" />
+
+    </LinearLayout>
+</ScrollView>
